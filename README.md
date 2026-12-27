@@ -26,10 +26,10 @@ I enjoy experimenting with different ideas, solving problems, and understanding 
 <!-- Contribution Snake -->
 <p align="center">
   <img
-  src="https://github.com/mvearve/mvearve/raw/refs/heads/output/github-contribution-grid-snake.svg"
-  width="100%"
-  alt="Contribution Snake"
-/>
+    src="https://github.com/mvearve/mvearve/raw/refs/heads/output/github-contribution-grid-snake-dark.svg"
+    width="100%"
+    alt="Contribution Snake"
+  />
 </p>
 
 ---
