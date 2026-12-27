@@ -14,11 +14,11 @@ i like experimenting with ideas, solving problems, and figuring out how things a
 
 <!-- Social Links -->
 <p align="left">
-  <a href="wa.me/6285880878469">
-    <img src="https://img.shields.io/badge/WhatsApp-25D366?style=flat&logo=whatsapp&logoColor=white" />
+  <a href="mailto:maeve.eu@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="instagram.com/maevecz_">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" />
+  <a href="https://discord.gg/GQUZ5Gmbcx">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
 
