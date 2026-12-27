@@ -19,6 +19,7 @@ jobs:
           github_user_name: mvearve
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%23c084fc&color_dots=%230d1117,%231610b5,%233b82f6,%238b5cf6,%23c084fc
+            dist/github-contribution-grid-snake.gif?color_snake=%23c084fc&color_dots=%230d1117,%231610b5,%233b82f6,%238b5cf6,%23c084fc&color_background=%230d1117
 
       - name: Deploy to Output Branch
         uses: peaceiris/actions-gh-pages@v4
