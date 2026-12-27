@@ -5,11 +5,11 @@
 
 # Hi 👋! I'm Yuzin
 
-I'm a student developer from Indonesia, currently in semester 16.
+im a student dev from indonesia, currently on my 16th semester
 
-I'm passionate about technology, software development, and building things with code. I'm still learning, exploring new technologies, and trying to become a good software engineer.
+really into tech, coding, and building random stuff with code. still learning, exploring new things, and tryna become a better software engineer
 
-I enjoy experimenting with different ideas, solving problems, and understanding how things work behind the scenes.
+i like experimenting with ideas, solving problems, and figuring out how things actually work behind the scenes, lwk just curious about how stuff works, ngl
 
 <!-- Social Links -->
 <p align="left">
@@ -26,7 +26,7 @@ I enjoy experimenting with different ideas, solving problems, and understanding 
 <!-- Contribution Snake -->
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/mvearve/mvearve/output/github-contribution-grid-snake.svg?v=5"
+    src="https://raw.githubusercontent.com/mvearve/mvearve/output/contribution-snake-blue.svg?v=1"
     width="100%"
     alt="Contribution Snake"
   />
