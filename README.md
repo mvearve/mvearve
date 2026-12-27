@@ -35,7 +35,7 @@ I enjoy experimenting with different ideas, solving problems, and understanding 
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mvearve&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&area=true&hide_border=true&height=180"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mvearve&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&area=true&hide_border=true&height=200"
     width="100%"
     alt="Contribution Graph"
   />
