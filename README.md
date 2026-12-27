@@ -25,14 +25,16 @@ I enjoy experimenting with different ideas, solving problems, and understanding 
 
 <!-- Contribution Snake -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mvearve/output/main/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
+  <img
+  src="https://github.com/mvearve/mvearve/raw/refs/heads/output/github-contribution-grid-snake.svg"
+  width="100%"
+  alt="Contribution Snake"
+/>
 </p>
 
 ---
 
 <!-- Contribution Graph -->
-<h3 align="center">K. Yuzin Contribution Graph</h3>
-
 <p align="center">
   <img
     src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mvearve&bg_color=0d1117&color=58a6ff&line=2ea043&point=ffffff&area=true&hide_border=true&height=200"
