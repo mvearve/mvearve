@@ -5,9 +5,6 @@
 
 # Hi 👋! I'm Yuzin
 
-<p align="center">
-  <img src="./14yo.png" width="78%" alt="Yuzin profile banner" />
-</p>
 
 im a student dev from indonesia, currently on my 16th semester
 
