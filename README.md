@@ -26,7 +26,7 @@ i like experimenting with ideas, solving problems, and figuring out how things a
 <!-- Contribution Snake -->
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/mvearve/mvearve/output/contribution-snake-blue.svg?v=1"
+    src="https://raw.githubusercontent.com/mvearve/mvearve/f80d2b8a80cff18a00d9124b7b5e37c4f4c8d682/contribution-snake-blue.svg"
     width="100%"
     alt="Contribution Snake"
   />
