@@ -26,7 +26,7 @@ I enjoy experimenting with different ideas, solving problems, and understanding 
 <!-- Contribution Snake -->
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/mvearve/mvearve/output/github-contribution-grid-snake.gif"
+    src="https://raw.githubusercontent.com/mvearve/mvearve/output/github-contribution-grid-snake.gif?v=3"
     width="100%"
     alt="Contribution Snake"
   />
